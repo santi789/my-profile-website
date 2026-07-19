@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟุจิ - แนะนำตัวเอง</title>
+</head>
+<body align="center">
+
+    <!-- ส่วนหัวของเว็บไซต์ -->
+    <header>
+        <img src="https://placehold.co/150x150" alt="รูปโปรไฟล์ของฟุจิ" width="150" height="150">
+        <h1>สวัสดีครับ ผมชื่อ ฟุจิ</h1>
+        <p>นักศึกษาสาขา Software Engineering มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา</p>
+    </header>
+
+    <!-- เมนูนำทาง -->
+    <nav>
+        <a href="#about">เกี่ยวกับฉัน</a> |
+        <a href="#skills">ทักษะ</a> |
+        <a href="#contact">ติดต่อ</a>
+    </nav>
+
+    <main>
+
+        <section id="about" align="left">
+            <h2>เกี่ยวกับฉัน</h2>
+            <p>ผมเป็นนักศึกษาสาขา Software Engineering ที่ RMUTL ก่อนหน้านี้เรียน ปวส. สาขาเทคโนโลยีสารสนเทศมาก่อน สนใจด้าน <strong>Web Development</strong> เป็นพิเศษ</p>
+            <p>นอกจากเว็บแล้วก็สนใจฝั่ง <em>AI และ Data</em> ด้วย อยากลองทำโปรเจกต์ที่เอาสองอย่างนี้มารวมกันในอนาคต</p>
+        </section>
+
+        <section id="skills" align="left">
+            <h2>ทักษะที่มี</h2>
+            <ul>
+                <li>HTML / CSS</li>
+                <li>C Programming</li>
+                <li>Networking พื้นฐาน</li>
+                <li>กำลังฝึก JavaScript เพิ่มเติม</li>
+            </ul>
+
+            <h2>ตารางแสดงข้อมูลการเรียน</h2>
+            <table border="1" cellpadding="8" cellspacing="0" align="center">
+                <caption>ประวัติการศึกษา</caption>
+                <tr>
+                    <th>ระดับการศึกษา</th>
+                    <th colspan="2">รายละเอียด</th>
+                </tr>
+                <tr>
+                    <td>ปวส.</td>
+                    <td>สาขา</td>
+                    <td>เทคโนโลยีสารสนเทศ</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">ปริญญาตรี</td>
+                    <td>มหาวิทยาลัย</td>
+                    <td>RMUTL</td>
+                </tr>
+                <tr>
+                    <td>สาขา</td>
+                    <td>Software Engineering</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact" align="left">
+            <h2>ติดต่อฉัน</h2>
+            <form action="#" method="post">
+                <label>ชื่อของคุณ:</label>
+                <input type="text" name="name"><br><br>
+
+                <label>อีเมล:</label>
+                <input type="email" name="email"><br><br>
+
+                <label>ข้อความ:</label><br>
+                <textarea name="message" rows="4" cols="30"></textarea><br><br>
+
+                <button type="submit">ส่งข้อความ</button>
+            </form>
+
+            <!-- ลิงก์ไปยัง Social Media -->
+            <p>ตามฉันได้ที่:
+                <a href="https://github.com/BEER-BOY" target="_blank">GitHub</a> |
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fuji. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
